@@ -11,7 +11,11 @@
 小鱼Poker提供了适用于安卓系统的版本，让你在移动设备上也能畅享扑克的乐趣。以下是安卓下载和安装步骤：
 
 访问官网：
-打开你的浏览器，输入小鱼Poker官网地址（https://xyu.poker/ 或 https://mvip.poker/），进入官方网站。
+打开你的浏览器，输入小鱼Poker官网地址:
+[https://xyu.poker/ ](https://xyu.poker/ ) 
+[https://mvip.poker/](https://mvip.poker/)
+
+进入官方网站。
 
 找到安卓下载链接：
 在官网首页找到“下载”按钮或下载链接，点击进入下载页面。
